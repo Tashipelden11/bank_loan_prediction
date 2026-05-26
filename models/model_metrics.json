@@ -1,0 +1,26 @@
+{
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.595,
+      "precision": 0.36507936507936506,
+      "recall": 0.5629370629370629,
+      "f1_score": 0.44291609353507566
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.548,
+      "precision": 0.3278008298755187,
+      "recall": 0.5524475524475524,
+      "f1_score": 0.4114583333333333
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.698,
+      "precision": 0.3974358974358974,
+      "recall": 0.10839160839160839,
+      "f1_score": 0.17032967032967034
+    }
+  ],
+  "best_model": "Logistic Regression"
+}
